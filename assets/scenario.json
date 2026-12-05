@@ -1,0 +1,7 @@
+{
+  "triggers": [
+    { "triggerTime": 4.0, "type": "jaywalker", "startPos": [28.0, 0.0, 6.0], "velocity": [0.0, 0.0, -1.4] },
+    { "triggerTime": 8.0, "type": "animal", "startPos": [55.0, 0.0, -5.5], "velocity": [0.0, 0.0, 1.1] },
+    { "triggerTime": 10.5, "type": "jaywalker", "startPos": [72.0, 0.0, 5.0], "velocity": [0.0, 0.0, -1.2] }
+  ]
+}
